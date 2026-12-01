@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1700000000001",
+    "title": "Getting Started with Node.js and Express",
+    "content": "Express makes building REST APIs straightforward and modular.",
+    "author": "Jane Doe",
+    "category": "Backend",
+    "createdAt": "2026-12-01T10:00:00.000Z"
+  }
+]
